@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "result": {
+  "item": "duskgarden:wing_bucket",
+  "count": 1
+ },
+ "pattern": [
+  "WWW",
+  "WCW",
+  "WWW"
+ ],
+ "key": {
+  "W": {
+   "item": "duskgarden:wing"
+  },
+  "C": {
+   "item": "minecraft:bucket"
+  }
+ }
+}

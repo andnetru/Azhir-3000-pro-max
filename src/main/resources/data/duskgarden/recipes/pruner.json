@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "result": {
+  "item": "duskgarden:pruner",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:shears"
+  },
+  {
+   "item": "minecraft:amethyst_shard"
+  },
+  {
+   "item": "minecraft:stick"
+  }
+ ]
+}

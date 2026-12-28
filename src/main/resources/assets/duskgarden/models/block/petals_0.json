@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "petals": "duskgarden:item/petals",
+  "particle": "duskgarden:item/petals"
+ },
+ "elements": [
+  {
+   "from": [
+    8,
+    0.2,
+    0
+   ],
+   "to": [
+    16,
+    0.2,
+    8
+   ],
+   "faces": {
+    "up": {
+     "texture": "#petals",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 0
+    },
+    "down": {
+     "texture": "#petals",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 0
+    }
+   }
+  }
+ ]
+}

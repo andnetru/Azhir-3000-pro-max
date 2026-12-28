@@ -1,0 +1,6 @@
+{
+ "type":"minecraft:crafting_shaped",
+ "pattern":[" F "," W ","WPW"],
+ "key":{"F":{"item":"minecraft:allium"},"W":{"item":"minecraft:black_wool"},"P":{"item":"minecraft:purple_dye"}},
+ "result":{"item":"duskgarden:ritual_hat"}
+}

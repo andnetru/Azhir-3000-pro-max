@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "result": {
+  "item": "duskgarden:wing",
+  "count": 8
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:cooked_chicken"
+  }
+ ]
+}

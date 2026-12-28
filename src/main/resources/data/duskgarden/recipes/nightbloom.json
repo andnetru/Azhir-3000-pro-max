@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "result": {
+  "item": "duskgarden:nightbloom",
+  "count": 1
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:allium"
+  },
+  {
+   "item": "duskgarden:dusk_moss"
+  },
+  {
+   "item": "minecraft:glow_berries"
+  }
+ ]
+}

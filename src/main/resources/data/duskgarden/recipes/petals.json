@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "result": {
+  "item": "duskgarden:petals",
+  "count": 4
+ },
+ "ingredients": [
+  {
+   "item": "duskgarden:nightbloom"
+  }
+ ]
+}

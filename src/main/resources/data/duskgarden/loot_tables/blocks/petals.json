@@ -1,0 +1,211 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "duskgarden:petals",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 1,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "1"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 1,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "2"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "3"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 1,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "4"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "5"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "6"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "7"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 1,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "8"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "9"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "10"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "11"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 2,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "12"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "13"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 3,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "14"
+         }
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 4,
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "duskgarden:petals",
+         "properties": {
+          "petals": "15"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

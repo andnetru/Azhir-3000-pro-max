@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "result": {
+  "item": "duskgarden:azhir_hat",
+  "count": 1
+ },
+ "pattern": [
+  " F ",
+  " W ",
+  "WBW"
+ ],
+ "key": {
+  "F": {
+   "item": "minecraft:allium"
+  },
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "B": {
+   "item": "duskgarden:feast"
+  }
+ }
+}

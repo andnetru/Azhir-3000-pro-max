@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "duskgarden:item/dusk_sapling"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "result": {
+  "item": "duskgarden:swarm_charm",
+  "count": 1
+ },
+ "pattern": [
+  " A ",
+  "MEM",
+  " A "
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "M": {
+   "item": "minecraft:phantom_membrane"
+  },
+  "E": {
+   "item": "duskgarden:essence"
+  }
+ }
+}

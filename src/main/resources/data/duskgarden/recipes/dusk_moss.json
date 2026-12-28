@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "result": {
+  "item": "duskgarden:dusk_moss",
+  "count": 4
+ },
+ "ingredients": [
+  {
+   "item": "minecraft:moss_block"
+  },
+  {
+   "item": "minecraft:amethyst_shard"
+  },
+  {
+   "item": "duskgarden:essence"
+  }
+ ]
+}

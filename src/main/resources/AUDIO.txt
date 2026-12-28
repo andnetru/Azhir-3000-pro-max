@@ -1,0 +1,23 @@
+Sounds shipped with this build:
+
+Effect sounds for the Azure abilities (wake, spike, claw, slam, rift, seed, bind,
+grab, toss, summon) are taken from user uploads of the Forsaken / Azure in-game
+effects on the Voicemod Tuna soundboard by SquareFlangerFlutter27443:
+https://tuna.voicemod.net/sound/8acb4962-a1b0-44d3-ac02-2e4e0e17af9c
+These are unofficial community uploads, not an official Roblox release.
+
+Per-file mapping to the original Azure ability names:
+  wake.ogg   <- Azure Blooming
+  spike.ogg  <- Azure Perforating (swing)
+  claw.ogg   <- Azure Pummeling
+  slam.ogg   <- Azure Burrowing
+  rift.ogg   <- Azure Unearthing
+  seed.ogg   <- Azure Stigmatize
+  bind.ogg   <- Azure Enstrangle
+  grab.ogg   <- Azure Grab
+  toss.ogg   <- Azure Enstrangle Grab + Throw
+  summon.ogg <- Azure Inflorescence
+
+release.ogg and shot.ogg keep the sounds of the previous build:
+original synthesis mixed with excerpts from Kenney Impact Sounds (CC0),
+https://kenney.nl/assets/impact-sounds

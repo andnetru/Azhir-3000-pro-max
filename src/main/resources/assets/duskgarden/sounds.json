@@ -1,0 +1,63 @@
+{
+  "help":{"sounds":["duskgarden:help"]}, "barn":{"sounds":["duskgarden:barn"]},
+  "wake": {
+    "sounds": [
+      "duskgarden:wake"
+    ]
+  },
+  "release": {
+    "sounds": [
+      "duskgarden:release"
+    ]
+  },
+  "spike": {
+    "sounds": [
+      "duskgarden:spike"
+    ]
+  },
+  "seed": {
+    "sounds": [
+      "duskgarden:seed"
+    ]
+  },
+  "bind": {
+    "sounds": [
+      "duskgarden:bind"
+    ]
+  },
+  "grab": {
+    "sounds": [
+      "duskgarden:grab"
+    ]
+  },
+  "toss": {
+    "sounds": [
+      "duskgarden:toss"
+    ]
+  },
+  "summon": {
+    "sounds": [
+      "duskgarden:summon"
+    ]
+  },
+  "claw": {
+    "sounds": [
+      "duskgarden:claw"
+    ]
+  },
+  "slam": {
+    "sounds": [
+      "duskgarden:slam"
+    ]
+  },
+  "rift": {
+    "sounds": [
+      "duskgarden:rift"
+    ]
+  },
+  "shot": {
+    "sounds": [
+      "duskgarden:shot"
+    ]
+  }
+}
