@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   release:
-    if: github.repository == 'andnetru/Azhir-3000-pro-max' && github.event.before == 'a89cec8eee13ebc0134d0101fae0743372c4d951'
+    if: github.repository == 'andnetru/Azhir-3000-pro-max' && github.event.before == '86464ebb7dba95940d0218dfd3c288e7e66b1061'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -18,7 +18,7 @@ jobs:
           set -eu
           file=Vines-1.7.0-r16.jar
           commit=a89cec8eee13ebc0134d0101fae0743372c4d951
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$commit" > "$file"
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$commit/$file" -o "$file"
           echo "56bff42d5bedbb498955068bd5a30947993ca6a56ecb2aa95754953e6f89ab9c  $file" | sha256sum -c -
           gh release create 1.7.0-r16 "$file" --repo "$GITHUB_REPOSITORY" --target "$commit" --title 'Лозы 1.7.0-r16' --notes 'Для Minecraft Java 1.20.4, Fabric Loader 0.15 или новее, Fabric API и Java 17.
 
